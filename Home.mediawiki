@@ -1,0 +1,27 @@
+= Welcome to the Official Basic RPG wiki! =
+This is the official wiki for Basic RPG, the RPG-style grinding game where you beat monsters to become stronger!
+__TOC__
+== About the Developer ==
+<blockquote>Oh, hello there! I am Stiathirs the Protogen, the sole developer of Basic RPG. This game has been a bit of a passion project of mine which started in the summer of 2018.
+<br><br>
+Development has been on and off throughout the years, and I eventually stopped working on the project in the fall of 2019. The project originally started because of something I had seen in the [[Twine Cookbook|https://twinery.org/cookbook/]], which was RPG mechanics. This inspired me to make a game which involved RPG-like mechanics, and to push Twine (and Harlowe) to its limits. Now that I've come back in 2022, I've seen just how terrible my game was, and wanted to improve it.
+<br><br>
+Over time, I wasted away developing this game that I thought nobody would even want to play. However, this didn't seem to be completely true, as I actually bothered to write over 48 more kilobytes of text improving the game and expanding upon what was originally just a concept which would never come to completion. If the past me looked at this without any knowledge of why I continued working on this abandoned project, they'd laugh at the fact I bothered to expand it.
+<br><br>
+Over the course of developing this game, I've learned about just how much potential the Harlowe engine (and Twine in general) really has. It's not just a gamebook maker, it's an entire game development engine. Granted, it might not be your traditional game development engine like Unity or Unreal, it's still very powerful and allows you to make a game that nobody else would bother doing in either.
+<br><br>
+Funny thing is, I used to want to be a gamedev. Around the time I abandoned this project back in 2019 was when I realized I didn't want to be a professional gamedev. Now that I've come back to this game and started developing it again, I realize I want game making to be a hobby, not a career. I want to enjoy what I'm making, and not have someone boss me around to finish a game that doesn't interest me.
+<br><br>
+Overall, this has been (and still is) a fun project to work on, and I hope that you can see the passion I've put into this game. Remember to revisit projects you abandon, maybe you'll re-ignite your passion for it.
+<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;- Stiathirs the Protogen</blockquote>
+
+== Game Link ==
+Visit the [[main website|https://stiathirstheprotogen.github.io/BasicRPG]] to play.
+
+== Last Update ==
+=== Kill Count Bugfix - 4.8 ===
+* Fixed a bug where winning a fight you lost initiative counted as 2 kills rather than one.
+
+== Contributing ==
+Want to contribute to this wiki or the game? Submit a [[pull request|https://github.com/StiathirsTheProtogen/BasicRPG/pulls]]!
